@@ -35,13 +35,8 @@ The following **additional** features are implemented:
 
 ## Video Walkthrough
 
-Here's a walkthrough of implemented required features:
-
-
-<!-- Replace this with whatever GIF tool you used! -->
-GIF created with ...  GIF tool here
-[Kap](https://getkap.co/) for macOS
-
+[Imgur](imgur.com/a/W8AY79p)
+[Imgur](https://imgur.com/a/wOJRm4J)
 
 ## Notes
 
