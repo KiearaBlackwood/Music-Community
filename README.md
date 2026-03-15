@@ -4,7 +4,7 @@ Submitted by: Kieara Blackwood
 
 About this web app: In this project, I create a virtual community space with an interactive interface that allows users to explore events by location. The user should be able to click on one of at least four locations and view events that have occurred or will occur there. T
 
-Time spent: 20 hours
+Time spent: 25 hours
 
 ## Required Features
 
@@ -37,7 +37,6 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented required features:
 
-<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with ...  GIF tool here
