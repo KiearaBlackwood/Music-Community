@@ -36,6 +36,7 @@ The following **additional** features are implemented:
 ## Video Walkthrough
 
 [Imgur](imgur.com/a/W8AY79p)
+
 [Imgur](https://imgur.com/a/wOJRm4J)
 
 ## Notes
